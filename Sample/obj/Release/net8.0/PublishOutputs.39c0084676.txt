@@ -1,0 +1,11 @@
+D:\Backend\Sample\Sample\obj\Release\net8.0\PubTmp\Out\Sample.exe
+D:\Backend\Sample\Sample\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+D:\Backend\Sample\Sample\obj\Release\net8.0\PubTmp\Out\appsettings.json
+D:\Backend\Sample\Sample\obj\Release\net8.0\PubTmp\Out\Sample.dll
+D:\Backend\Sample\Sample\obj\Release\net8.0\PubTmp\Out\Sample.deps.json
+D:\Backend\Sample\Sample\obj\Release\net8.0\PubTmp\Out\Sample.runtimeconfig.json
+D:\Backend\Sample\Sample\obj\Release\net8.0\PubTmp\Out\Sample.pdb
+D:\Backend\Sample\Sample\obj\Release\net8.0\PubTmp\Out\Microsoft.OpenApi.dll
+D:\Backend\Sample\Sample\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+D:\Backend\Sample\Sample\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Backend\Sample\Sample\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll
