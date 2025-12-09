@@ -20,6 +20,7 @@ public class EntriesController : ControllerBase
         return await conn.ExecuteScalarAsync<int>(sql, entry);
     }
 
+// this is the put method
     [HttpPut("{id}")]
     public async Task<int> UpdateEntry(int id, TimesheetEntry entry)
     {
